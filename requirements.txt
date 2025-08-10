@@ -1,0 +1,16 @@
+# Image Scanner Application Dependencies
+
+# Core dependencies
+Pillow>=10.0.0              # Image processing and format detection
+pytest>=7.4.0               # Testing framework
+pytest-cov>=4.1.0           # Test coverage reporting
+click>=8.1.0                # CLI interface
+
+# Development dependencies
+black>=23.0.0               # Code formatting
+flake8>=6.0.0               # Linting
+mypy>=1.5.0                 # Type checking
+
+# Additional utilities
+tqdm>=4.65.0                # Progress bars for long operations
+pathlib>=1.0.1              # Enhanced path handling (built-in but explicit)
